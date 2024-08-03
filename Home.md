@@ -20,3 +20,4 @@ O processo de organizar o agendamento e controle de uma laboratório. O software
 - **Consultar horários disponiveis:** Facilita a inscriçãopara horários disponiveis
 - **Agendamento de horarios:** Permite agendar horarios de acordo com a disponibilidade das salas.
 - **Controle de frequencia:** Permite registrar os estudantes para realizar a frequencia.
+- **Pesquisar sala ou horário especifico:** Permite pesquisar por aulas ou horarios especificos que estejam agendados.
