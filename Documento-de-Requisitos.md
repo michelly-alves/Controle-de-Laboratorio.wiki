@@ -143,7 +143,3 @@ O Sistema de Controle de Laboratório permitirá aos usuários consultar horári
 
 ## 9. Rastreabilidade de Requisitos
 - Cada requisito funcional e não funcional será mapeado para casos de uso específicos para garantir a cobertura completa e a capacidade de teste do sistema.
-
----
-
-Este documento serve como guia para o desenvolvimento do Sistema de Controle de Laboratório, garantindo que todos os requisitos e expectativas sejam claramente definidos e atendidos.
