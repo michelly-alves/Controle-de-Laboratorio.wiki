@@ -30,7 +30,7 @@
 
 # Casos de Uso Completos
 
-## 9. Remover Conta de Usuário
+## 6. Remover Conta de Usuário
 
 **Escopo:** Sistema de Gerenciamento de Contas
 
