@@ -23,9 +23,8 @@ O sistema será utilizado por estudantes, professores e administradores para con
 O Sistema de Controle de Laboratório permitirá aos usuários consultar horários disponíveis, agendar horários, controlar a frequência e pesquisar por horários ou salas específicas de forma automatizada.
 
 ### 2.2 Usuários
-- **Estudantes:** Consultar e agendar horários para uso do laboratório, bem como registrar presença.
+- **Estudantes:** Consultar e agendar horários para uso do laboratório.
 - **Professores:** Consultar e agendar horários, registrar a frequência dos alunos.
-- **Administradores:** Gerenciar horários, salas e controlar a frequência de uso do laboratório.
 
 ### 2.3 Premissas e Dependências
 - O sistema deverá estar disponível online para acesso dos usuários.
@@ -47,12 +46,6 @@ O Sistema de Controle de Laboratório permitirá aos usuários consultar horári
 - **Entrada:** Informações de agendamento fornecidas pelo usuário (data, hora, sala).
 - **Processo:** O sistema verifica a disponibilidade e registra o agendamento no banco de dados.
 - **Saída:** Confirmação do agendamento ao usuário.
-
-### 3.3 Controle de Frequência
-- **Descrição:** O sistema permitirá que os usuários registrem a frequência de presença no laboratório.
-- **Entrada:** Informações de presença fornecidas pelo usuário (nome, data, hora).
-- **Processo:** O sistema registra a frequência no banco de dados.
-- **Saída:** Confirmação do registro de presença ao usuário.
 
 ### 3.4 Pesquisar Sala ou Horário Específico
 - **Descrição:** O sistema permitirá que os usuários pesquisem por horários ou salas específicas que estejam agendadas.
