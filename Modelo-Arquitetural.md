@@ -82,11 +82,7 @@ Este modelo arquitetural adota uma abordagem em camadas, usando Angular para a c
 
 **Responsabilidade:**
 - Integração com serviços externos
-- Middleware e filas de mensagens
 
-**Componentes:**
-- **Adaptadores de Integração:** Gerenciam a comunicação com serviços externos.
-- **Mensageria:** Filas para comunicação assíncrona.
 
 ## Fluxo de Dados
 
@@ -104,15 +100,3 @@ Este modelo arquitetural adota uma abordagem em camadas, usando Angular para a c
    - O serviço de negócios verifica a disponibilidade e registra o agendamento no banco de dados.
    - A confirmação é enviada de volta ao Angular, que exibe a mensagem de sucesso na UI.
 
-3. **Registro de Frequência:**
-   - O usuário envia uma solicitação de registro de frequência via UI em Angular.
-   - O serviço Angular faz uma chamada HTTP ao controlador REST do Spring Boot.
-   - O controlador Spring Boot valida a solicitação e a passa para o serviço de negócios.
-   - O serviço de negócios registra a frequência no banco de dados.
-   - A confirmação é enviada de volta ao Angular, que exibe a mensagem de sucesso na UI.
-
----
-
-## Considerações Finais
-
-Este modelo arquitetural garante uma organização modular e escalável, permitindo fácil manutenção e evolução do sistema. A separação clara entre frontend (Angular) e backend (Spring Boot) promove uma arquitetura limpa e bem definida, facilitando o desenvolvimento, testes e futuras integrações com outros sistemas.
