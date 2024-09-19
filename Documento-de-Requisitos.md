@@ -8,7 +8,7 @@
 Este documento tem como objetivo descrever os requisitos funcionais e não funcionais para o desenvolvimento do sistema de Controle de Laboratório. Este sistema visa facilitar o processo de agendamento e controle de frequência em laboratórios, automatizando tarefas e minimizando erros humanos.
 
 ### 1.2 Escopo
-O sistema será utilizado por estudantes, professores e administradores para consultar horários disponíveis, agendar horários, controlar a frequência e pesquisar salas ou horários específicos.
+O sistema será utilizado por estudantes, professores e administradores para consultar horários disponíveis, agendar horários e pesquisar salas ou horários específicos.
 
 ### 1.3 Definições, Acrônimos e Abreviações
 - **Sistema:** Sistema de Controle de Laboratório
@@ -20,15 +20,15 @@ O sistema será utilizado por estudantes, professores e administradores para con
 ## 2. Descrição Geral
 
 ### 2.1 Visão Geral do Produto
-O Sistema de Controle de Laboratório permitirá aos usuários consultar horários disponíveis, agendar horários, controlar a frequência e pesquisar por horários ou salas específicas de forma automatizada.
+O Sistema de Controle de Laboratório permitirá aos usuários consultar horários disponíveis, agendar horários e pesquisar por horários ou salas específicas de forma automatizada.
 
 ### 2.2 Usuários
 - **Estudantes:** Consultar e agendar horários para uso do laboratório.
-- **Professores:** Consultar e agendar horários, registrar a frequência dos alunos.
+- **Professores:** Consultar e agendar horários.
 
 ### 2.3 Premissas e Dependências
 - O sistema deverá estar disponível online para acesso dos usuários.
-- Será necessário um banco de dados para armazenar informações sobre horários, agendamentos e frequências.
+- Será necessário um banco de dados para armazenar informações sobre horários, agendamentos.
 - O sistema deverá ser compatível com navegadores web modernos.
 
 ---
@@ -61,7 +61,7 @@ O Sistema de Controle de Laboratório permitirá aos usuários consultar horári
 - O sistema deve responder às consultas e agendamentos em até 2 segundos.
 
 ### 4.2 Segurança
-- O sistema deve garantir que somente usuários autenticados possam realizar agendamentos e registros de frequência.
+- O sistema deve garantir que somente usuários autenticados possam realizar agendamentos.
 
 ### 4.3 Usabilidade
 - A interface do usuário deve ser intuitiva e fácil de usar, permitindo que os usuários realizem suas tarefas com mínima orientação.
@@ -89,15 +89,7 @@ O Sistema de Controle de Laboratório permitirá aos usuários consultar horári
 3. O sistema verifica a disponibilidade do horário.
 4. O sistema registra o agendamento e confirma ao usuário.
 
-### 5.3 UC03: Registrar Frequência
-**Ator Principal:** Usuário (Estudante/Professor/Administrador)  
-**Pré-condições:** O usuário deve estar autenticado no sistema.  
-**Fluxo Principal:**
-1. O usuário seleciona a opção para registrar a frequência.
-2. O usuário fornece as informações de presença (nome, data, hora).
-3. O sistema registra a frequência e confirma ao usuário.
-
-### 5.4 UC04: Pesquisar Sala ou Horário Específico
+### 5.3 UC03: Pesquisar Sala ou Horário Específico
 **Ator Principal:** Usuário (Estudante/Professor/Administrador)  
 **Pré-condições:** O usuário deve estar autenticado no sistema.  
 **Fluxo Principal:**
@@ -110,11 +102,11 @@ O Sistema de Controle de Laboratório permitirá aos usuários consultar horári
 ## 6. Requisitos de Interface
 
 ### 6.1 Interface de Usuário
-- A interface deve permitir fácil navegação entre as funcionalidades de consulta, agendamento e registro de frequência.
+- A interface deve permitir fácil navegação entre as funcionalidades de consulta e agendamento.
 - As informações devem ser exibidas de forma clara e organizada.
 
 ### 6.2 Interface de Software
-- O sistema deve se comunicar com o banco de dados para armazenar e recuperar informações de agendamentos e frequências.
+- O sistema deve se comunicar com o banco de dados para armazenar e recuperar informações de agendamentos.
 
 ### 6.3 Interface de Hardware
 - O sistema deve ser acessível a partir de dispositivos com navegadores web.
@@ -128,9 +120,8 @@ O Sistema de Controle de Laboratório permitirá aos usuários consultar horári
 ---
 
 ## 8. Critérios de Aceitação
-- O sistema deve permitir aos usuários consultarem horários disponíveis, realizarem agendamentos e registrarem frequências sem erros.
+- O sistema deve permitir aos usuários consultarem horários disponíveis, realizarem agendamentos sem erros.
 - O sistema deve ser acessível e funcionar corretamente em navegadores web modernos.
-- Os dados de agendamentos e frequências devem ser armazenados e recuperados corretamente do banco de dados.
 
 ---
 
