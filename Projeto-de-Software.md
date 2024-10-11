@@ -84,19 +84,3 @@ Este modelo arquitetural adota uma abordagem em camadas, usando Angular para a c
 - Integração com serviços externos
 
 
-## Fluxo de Dados
-
-1. **Consulta de Horários Disponíveis:**
-   - O usuário envia uma solicitação de consulta via UI em Angular.
-   - O serviço Angular faz uma chamada HTTP ao controlador REST do Spring Boot.
-   - O controlador Spring Boot passa a solicitação para o serviço de negócios.
-   - O serviço de negócios consulta o repositório e retorna os horários disponíveis.
-   - A resposta é enviada de volta ao Angular, que exibe os horários na UI.
-
-2. **Agendamento de Horários:**
-   - O usuário envia uma solicitação de agendamento via UI em Angular.
-   - O serviço Angular faz uma chamada HTTP ao controlador REST do Spring Boot.
-   - O controlador Spring Boot valida a solicitação e a passa para o serviço de negócios.
-   - O serviço de negócios verifica a disponibilidade e registra o agendamento no banco de dados.
-   - A confirmação é enviada de volta ao Angular, que exibe a mensagem de sucesso na UI.
-
