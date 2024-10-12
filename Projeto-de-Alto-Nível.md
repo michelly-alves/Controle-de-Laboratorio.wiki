@@ -25,7 +25,7 @@ Este modelo arquitetural adota uma abordagem em camadas, usando Angular para a c
 - HTML, CSS, TypeScript
 
 **Componentes:**
-- **Componentes de UI:** Formulários para agendamento, consulta de horários, e registro de frequência.
+- **Componentes de UI:** Formulários para agendamento, consulta de horários.
 - **Serviços Angular:** Comunicação com o backend via HTTP.
 - **Roteamento Angular:** Gerenciamento da navegação entre diferentes vistas.
 
@@ -72,7 +72,6 @@ Este modelo arquitetural adota uma abordagem em camadas, usando Angular para a c
 - Hibernate
 
 **Componentes:**
-- **Repositórios/DAOs:** Implementam a lógica de acesso aos dados.
 - **Entidades JPA:** Representam as tabelas do banco de dados.
 
 **Conector:**
