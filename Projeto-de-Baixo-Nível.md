@@ -54,10 +54,33 @@ Atributos: id, nome, email e senha.
 Define os eventos.
 Atributos: id, nome, dataHora, local, professor_id e aluno_id.
 
-## Fluxo Geral do Sistema
-### Consulta de Horários
-* O usuário faz uma requisição GET /eventos para obter a lista de horários disponíveis.
-* O sistema consulta o banco de dados e retorna os eventos livres.
-### Cadastro de evento no Laboratório
-* O usuário envia um POST /eventos com as informações de data, hora e sala.
-* O cadastra o evento.
+## Repository
+
+AlunoRepository Gerencia as operações relacionadas ao Aluno no banco de dados.
+
+Métodos herdados do JpaRepository:
+
+* List<Aluno> findAll() – Retorna uma lista com todos os alunos.
+* Optional<Aluno> findById(Long id) – Busca um aluno pelo seu ID.
+* Aluno save(Aluno aluno) – Salva ou atualiza um aluno.
+* void deleteById(Long id) – Exclui um aluno pelo ID.
+* Métodos customizados:
+* Optional<Aluno> findByEmail(String email) – Busca um aluno pelo email.
+
+### ProfessorRepository 
+Gerencia as operações relacionadas ao Professor no banco de dados.
+Métodos herdados do JpaRepository:
+
+* List<Professor> findAll() – Retorna uma lista com todos os professores.
+* Optional<Professor> findById(Long id) – Busca um professor pelo seu ID.
+* Professor save(Professor professor) – Salva ou atualiza um professor.
+* void deleteById(Long id) – Exclui um professor pelo ID.
+
+### EventoRepository 
+Gerencia as operações relacionadas ao Evento no banco de dados.
+Métodos herdados do JpaRepository:
+
+* List<Evento> findAll() – Retorna uma lista com todos os eventos.
+* Optional<Evento> findById(Long id) – Busca um evento pelo seu ID.
+* Evento save(Evento evento) – Salva ou atualiza um evento.
+* void deleteById(Long id) – Exclui um evento pelo ID.
