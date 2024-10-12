@@ -8,7 +8,6 @@ Este modelo arquitetural adota uma abordagem em camadas, usando Angular para a c
 2. **Camada de Aplicação (Backend)**
 3. **Camada de Negócio**
 4. **Camada de Persistência de Dados**
-5. **Camada de Integração**
 
 ---
 
@@ -27,7 +26,6 @@ Este modelo arquitetural adota uma abordagem em camadas, usando Angular para a c
 **Componentes:**
 - **Componentes de UI:** Formulários para agendamento, consulta de horários.
 - **Serviços Angular:** Comunicação com o backend via HTTP.
-- **Roteamento Angular:** Gerenciamento da navegação entre diferentes vistas.
 
 **Conector:**
 - API REST para comunicação com a camada de aplicação (backend).
@@ -76,10 +74,3 @@ Este modelo arquitetural adota uma abordagem em camadas, usando Angular para a c
 
 **Conector:**
 - Comunicação com a camada de negócio para operações CRUD.
-
-### 5. Camada de Integração
-
-**Responsabilidade:**
-- Integração com serviços externos
-
-
