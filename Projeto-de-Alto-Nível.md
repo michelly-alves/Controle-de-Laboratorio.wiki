@@ -54,7 +54,7 @@ Este modelo arquitetural adota uma abordagem em camadas, usando Angular para a c
 - Regras e validações específicas do domínio
 
 **Componentes:**
-- **Serviços de Negócio:** Implementam a lógica e regras de agendamento, consulta e registro de frequência.
+- **Serviços de Negócio:** Implementam a lógica e regras de agendamento.
 
 **Conector:**
 - Comunicação com a camada de aplicação via injeção de dependência.
