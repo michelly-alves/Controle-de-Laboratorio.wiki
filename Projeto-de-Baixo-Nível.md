@@ -6,7 +6,7 @@ O projeto segue a arquitetura MVC (Model-View-Controller) com Spring Boot e est�
 * Controller: Lida com as requisições HTTP e fornece endpoints REST.
 * Model: Contém as entidades principais.
 * Repository: Fornece interfaces para interagir com o banco de dados.
-Design das Classes
+
 ## Controllers
 Os Controllers são responsáveis por receber e processar as requisições dos usuários.
 
