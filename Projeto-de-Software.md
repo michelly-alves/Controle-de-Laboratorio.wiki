@@ -12,14 +12,11 @@ O objetivo desta fase é detalhar a **estrutura geral do software**, além de re
 - **Autenticação:** Usuários devem poder fazer login com suas credenciais (e-mail e senha).
 - **Consulta de Horários Disponíveis:** O sistema deve listar os horários disponíveis para reserva de laboratórios.
 - **Agendamento de Horário:** Usuários devem ser capazes de agendar um horário em um laboratório disponível.
-- **Cancelamento de Agendamento:** Usuários devem poder cancelar um agendamento antes do horário marcado.
-- **Notificações:** O sistema deve enviar notificações confirmando agendamentos e cancelamentos.
 
 **Não Funcionais:**
 - **Segurança:** Deve ser implementado controle de acesso com autenticação segura (ex. JWT).
 - **Performance:** O sistema deve ser capaz de lidar com múltiplas requisições simultâneas, garantindo resposta rápida (tempo de resposta < 2 segundos).
 - **Escalabilidade:** O sistema deve ser projetado para suportar crescimento de usuários sem comprometer a performance.
-- **Compatibilidade:** O sistema deve funcionar em diferentes navegadores e dispositivos (responsividade).
 
 ---
 
