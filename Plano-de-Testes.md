@@ -167,7 +167,7 @@ Aqui está a continuação do plano de testes para os casos de uso UC01 a UC05, 
 - **Resultado Esperado:** O sistema deve validar as informações e criar uma nova conta com sucesso, enviando uma confirmação ao usuário.
 - **Resultado Alternativo:** Se o usuário fornecer informações inválidas ou incompletas, o sistema deve exibir uma mensagem de erro, como "Dados inválidos ou incompletos."
 
-### **CT06: Consultar Horários Disponíveis - Cenários de Erro**
+**CT06: Consultar Horários Disponíveis - Cenários de Erro**
 
 1. **Erro de Autenticação:**
    - **Causa:** O usuário não está autenticado no sistema.
@@ -179,7 +179,7 @@ Aqui está a continuação do plano de testes para os casos de uso UC01 a UC05, 
 
 ---
 
-### **CT07: Agendar Horário - Cenários de Erro**
+**CT07: Agendar Horário - Cenários de Erro**
 
 1. **Erro de Autenticação:**
    - **Causa:** O usuário não está autenticado no sistema.
@@ -195,7 +195,7 @@ Aqui está a continuação do plano de testes para os casos de uso UC01 a UC05, 
 
 ---
 
-### **CT08: Pesquisar Sala ou Horário Específico - Cenários de Erro**
+**CT08: Pesquisar Sala ou Horário Específico - Cenários de Erro**
 
 1. **Erro de Autenticação:**
    - **Causa:** O usuário não está autenticado no sistema.
@@ -211,7 +211,7 @@ Aqui está a continuação do plano de testes para os casos de uso UC01 a UC05, 
 
 ---
 
-### **CT09: Login - Cenários de Erro**
+**CT09: Login - Cenários de Erro**
 
 1. **Usuário ou Senha Inválidos:**
    - **Causa:** O usuário insere credenciais incorretas.
@@ -223,7 +223,7 @@ Aqui está a continuação do plano de testes para os casos de uso UC01 a UC05, 
 
 ---
 
-### **CT10: Cadastro - Cenários de Erro**
+**CT10: Cadastro - Cenários de Erro**
 
 1. **Dados Incompletos ou Inválidos:**
    - **Causa:** O usuário fornece informações incompletas ou inválidas (por exemplo, email inválido ou senha fraca).
