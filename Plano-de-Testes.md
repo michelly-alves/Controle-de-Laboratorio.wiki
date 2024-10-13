@@ -250,14 +250,14 @@ Aqui está a continuação do plano de testes para os casos de uso UC01 a UC05, 
 - Ambos Api e FrontEnd configurados
 
 ---
-### Tipos de Testes Utilizados:
+### 6. Tipos de Testes Utilizados
 - Testes Funcionais: Verificam se as funcionalidades do sistema funcionam conforme especificado (ex.: consultas, agendamentos, login).
 - Testes de Validação de Entrada: Avaliam se o sistema lida corretamente com dados de entrada incorretos ou inválidos.
 - Testes de Segurança: Testam o acesso a funcionalidades sem a autenticação necessária.
 - Testes de Robustez/Confiabilidade: Avaliam o comportamento do sistema diante de falhas.
 - Teste de Integração: Avaliam se o a camada de FrontEnd está realizando a conexão corretamente com a API.
 
-#### 6. Cronograma de Testes
+#### 7. Cronograma de Testes
 
 **Fases de Teste:**
   Para cada caso de teste, no máximo:
@@ -272,7 +272,7 @@ Aqui está a continuação do plano de testes para os casos de uso UC01 a UC05, 
 
 ---
 
-#### 7. Riscos e Mitigações
+#### 8. Riscos e Mitigações
 
 **Riscos:**
 - **Ambiente de teste indisponível:** Pode atrasar a execução dos testes.
