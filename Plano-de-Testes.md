@@ -167,6 +167,84 @@ Aqui está a continuação do plano de testes para os casos de uso UC01 a UC05, 
 - **Resultado Esperado:** O sistema deve validar as informações e criar uma nova conta com sucesso, enviando uma confirmação ao usuário.
 - **Resultado Alternativo:** Se o usuário fornecer informações inválidas ou incompletas, o sistema deve exibir uma mensagem de erro, como "Dados inválidos ou incompletos."
 
+### **CT06: Consultar Horários Disponíveis - Cenários de Erro**
+
+1. **Erro de Autenticação:**
+   - **Causa:** O usuário não está autenticado no sistema.
+   - **Resultado Esperado:** O sistema deve redirecionar o usuário para a página de login e exibir a mensagem "Sessão expirada. Faça login novamente para continuar."
+   
+2. **Erro de Conexão com o Banco de Dados:**
+   - **Causa:** O sistema não consegue acessar o banco de dados para obter os horários disponíveis.
+   - **Resultado Esperado:** O sistema deve exibir uma mensagem de erro, como "Erro de conexão com o banco de dados. Tente novamente mais tarde."
+
+3. **Horários Indisponíveis:**
+   - **Causa:** Não há horários disponíveis no sistema.
+   - **Resultado Esperado:** O sistema deve exibir a mensagem "Nenhum horário disponível."
+
+---
+
+### **CT07: Agendar Horário - Cenários de Erro**
+
+1. **Erro de Autenticação:**
+   - **Causa:** O usuário não está autenticado no sistema.
+   - **Resultado Esperado:** O sistema deve redirecionar o usuário para a página de login e exibir a mensagem "Sessão expirada. Faça login novamente para continuar."
+
+2. **Horário Indisponível:**
+   - **Causa:** O usuário tenta agendar um horário que já está reservado.
+   - **Resultado Esperado:** O sistema deve exibir a mensagem "Horário indisponível."
+
+3. **Erro de Validação de Dados:**
+   - **Causa:** O usuário fornece informações incorretas ou incompletas ao agendar (como data ou sala inválidas).
+   - **Resultado Esperado:** O sistema deve exibir a mensagem "Dados de agendamento inválidos."
+
+4. **Erro de Conexão com o Banco de Dados:**
+   - **Causa:** O sistema não consegue acessar o banco de dados para verificar a disponibilidade do horário.
+   - **Resultado Esperado:** O sistema deve exibir uma mensagem de erro, como "Erro de conexão com o banco de dados. Tente novamente mais tarde."
+
+---
+
+### **CT08: Pesquisar Sala ou Horário Específico - Cenários de Erro**
+
+1. **Erro de Autenticação:**
+   - **Causa:** O usuário não está autenticado no sistema.
+   - **Resultado Esperado:** O sistema deve redirecionar o usuário para a página de login e exibir a mensagem "Sessão expirada. Faça login novamente para continuar."
+
+2. **Nenhum Resultado Encontrado:**
+   - **Causa:** Os critérios de pesquisa não retornam resultados (por exemplo, uma sala ou horário inexistente).
+   - **Resultado Esperado:** O sistema deve exibir a mensagem "Nenhum resultado encontrado."
+
+3. **Erro de Validação de Dados:**
+   - **Causa:** O usuário fornece critérios de pesquisa inválidos ou incompletos (por exemplo, um horário fora do formato permitido).
+   - **Resultado Esperado:** O sistema deve exibir a mensagem "Critérios de pesquisa inválidos."
+
+---
+
+### **CT09: Login - Cenários de Erro**
+
+1. **Usuário ou Senha Inválidos:**
+   - **Causa:** O usuário insere credenciais incorretas.
+   - **Resultado Esperado:** O sistema deve exibir a mensagem "Usuário ou senha inválidos."
+
+2. **Conta Não Ativada:**
+   - **Causa:** O usuário tenta fazer login com uma conta que ainda não foi ativada.
+   - **Resultado Esperado:** O sistema deve exibir a mensagem "Conta não ativada. Verifique seu email para ativar sua conta."
+
+3. **Erro de Conexão com o Banco de Dados:**
+   - **Causa:** O sistema não consegue acessar o banco de dados para validar as credenciais.
+   - **Resultado Esperado:** O sistema deve exibir uma mensagem de erro, como "Erro de conexão com o banco de dados. Tente novamente mais tarde."
+
+---
+
+### **CT10: Cadastro - Cenários de Erro**
+
+1. **Dados Incompletos ou Inválidos:**
+   - **Causa:** O usuário fornece informações incompletas ou inválidas (por exemplo, email inválido ou senha fraca).
+   - **Resultado Esperado:** O sistema deve exibir a mensagem "Dados inválidos ou incompletos."
+
+2. **Conta Já Existente:**
+   - **Causa:** O usuário tenta cadastrar uma conta com um email que já está registrado no sistema.
+   - **Resultado Esperado:** O sistema deve exibir a mensagem "Conta já existente com este email."
+
  ---
 #### 5. Ambiente de Teste
 
