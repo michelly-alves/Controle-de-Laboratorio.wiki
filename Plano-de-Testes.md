@@ -20,7 +20,6 @@ O Sistema de Controle de Laboratório é uma solução digital que facilita a or
 ---
 
 #### 3. Casos de Uso
-Aqui está a continuação do plano de testes para os casos de uso UC01 a UC05, seguindo o padrão que você indicou:
 
 ---
 
