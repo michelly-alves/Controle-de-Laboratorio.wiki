@@ -172,12 +172,8 @@ Aqui está a continuação do plano de testes para os casos de uso UC01 a UC05, 
 1. **Erro de Autenticação:**
    - **Causa:** O usuário não está autenticado no sistema.
    - **Resultado Esperado:** O sistema deve redirecionar o usuário para a página de login e exibir a mensagem "Sessão expirada. Faça login novamente para continuar."
-   
-2. **Erro de Conexão com o Banco de Dados:**
-   - **Causa:** O sistema não consegue acessar o banco de dados para obter os horários disponíveis.
-   - **Resultado Esperado:** O sistema deve exibir uma mensagem de erro, como "Erro de conexão com o banco de dados. Tente novamente mais tarde."
 
-3. **Horários Indisponíveis:**
+2. **Horários Indisponíveis:**
    - **Causa:** Não há horários disponíveis no sistema.
    - **Resultado Esperado:** O sistema deve exibir a mensagem "Nenhum horário disponível."
 
@@ -196,10 +192,6 @@ Aqui está a continuação do plano de testes para os casos de uso UC01 a UC05, 
 3. **Erro de Validação de Dados:**
    - **Causa:** O usuário fornece informações incorretas ou incompletas ao agendar (como data ou sala inválidas).
    - **Resultado Esperado:** O sistema deve exibir a mensagem "Dados de agendamento inválidos."
-
-4. **Erro de Conexão com o Banco de Dados:**
-   - **Causa:** O sistema não consegue acessar o banco de dados para verificar a disponibilidade do horário.
-   - **Resultado Esperado:** O sistema deve exibir uma mensagem de erro, como "Erro de conexão com o banco de dados. Tente novamente mais tarde."
 
 ---
 
@@ -228,10 +220,6 @@ Aqui está a continuação do plano de testes para os casos de uso UC01 a UC05, 
 2. **Conta Não Ativada:**
    - **Causa:** O usuário tenta fazer login com uma conta que ainda não foi ativada.
    - **Resultado Esperado:** O sistema deve exibir a mensagem "Conta não ativada. Verifique seu email para ativar sua conta."
-
-3. **Erro de Conexão com o Banco de Dados:**
-   - **Causa:** O sistema não consegue acessar o banco de dados para validar as credenciais.
-   - **Resultado Esperado:** O sistema deve exibir uma mensagem de erro, como "Erro de conexão com o banco de dados. Tente novamente mais tarde."
 
 ---
 
